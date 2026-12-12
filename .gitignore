@@ -1,0 +1,24 @@
+# build output
+build/
+
+# runtime state and output: folders stay, contents ignored
+state/*
+!state/.gitkeep
+logs/*
+!logs/.gitkeep
+secrets/*
+!secrets/.gitkeep
+results/*
+!results/.gitkeep
+
+# logs
+*.log
+
+# keys and certificates: never in Git
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
