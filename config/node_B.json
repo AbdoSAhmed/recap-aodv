@@ -1,0 +1,21 @@
+{
+  "node_id": "B",
+  "listen_port": 5002,
+  "peers": [
+    {
+      "id": "A",
+      "host": "127.0.0.1",
+      "port": 5001
+    },
+    {
+      "id": "E",
+      "host": "127.0.0.1",
+      "port": 5005
+    }
+  ],
+  "boot_epoch_file": "state/boot_epoch_B.txt",
+  "own_dest_seq_file": "state/own_dest_seq_B.txt",
+  "peer_epoch_file": "state/peer_epoch_B.json",
+  "log_path": "logs/B.log",
+  "hmac_key_file": "secrets/hmac.key"
+}

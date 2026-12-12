@@ -22,7 +22,3 @@ results/*
 *.pfx
 id_rsa*
 id_ed25519*
-
-# python
-__pycache__/
-*.pyc
