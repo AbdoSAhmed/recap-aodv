@@ -1,0 +1,2 @@
+# This repository is C++17 only. The contract PDF is documentation, not source.
+docs/*.pdf linguist-documentation
